@@ -1,0 +1,13 @@
+name: warmup-sp500-env
+channels:
+  - conda-forge
+dependencies:
+  - python=3.10
+  - pandas
+  - numpy
+  - matplotlib
+  - notebook
+  - ipykernel
+  - pip
+  - pip:
+      - yfinance
